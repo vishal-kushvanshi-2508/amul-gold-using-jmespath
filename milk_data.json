@@ -1,0 +1,41 @@
+[
+    {
+        "name": "Amul Gold Milk",
+        "description": "Buy Amul Gold Milk for Rs.33.0 online. Amul Gold Milk at best prices with FREE shipping & cash on delivery. Only Genuine Products. 30 Day Replacement Guarantee.",
+        "image": [
+            "https://rukmini1.flixcart.com/image/1500/1500/xif0q/milk/v/y/k/500-gold-pouch-plain-amul-original-imah2hrgfkuanznh.jpeg?q=70",
+            "https://rukmini1.flixcart.com/image/1500/1500/xif0q/milk/p/m/r/500-gold-pouch-plain-amul-original-imah2hrgja3gpugy.jpeg?q=70",
+            "https://rukmini1.flixcart.com/image/1500/1500/xif0q/milk/6/k/e/500-gold-pouch-plain-amul-original-imah2hrg2gy2myxq.jpeg?q=70",
+            "https://rukmini1.flixcart.com/image/1500/1500/xif0q/milk/i/p/p/500-gold-pouch-plain-amul-original-imah2hrgxw7p7b9f.jpeg?q=70",
+            "https://rukmini1.flixcart.com/image/1500/1500/xif0q/milk/f/l/j/500-gold-pouch-plain-amul-original-imah2hrgqfakmgds.jpeg?q=70"
+        ],
+        "sku": "MLKHFR86C8QNQPT8",
+        "category": "milk",
+        "aggregateRating": {
+            "ratingValue": 4.5,
+            "reviewCount": 155,
+            "ratingCount": 1732,
+            "@type": "AggregateRating"
+        },
+        "brand": {
+            "name": "Amul",
+            "@type": "Brand"
+        },
+        "offers": {
+            "price": 33,
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition",
+            "hasMerchantReturnPolicy": {
+                "applicableCountry": "IN",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+                "description": "Returns are not permitted.",
+                "url": "https://www.flipkart.com/pages/returnpolicy",
+                "@type": "MerchantReturnPolicy"
+            },
+            "@type": "Offer"
+        },
+        "@context": "https://schema.org",
+        "@type": "Product"
+    }
+]
